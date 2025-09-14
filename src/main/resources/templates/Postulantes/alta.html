@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AltaPostulante</title>   
+    <link rel="stylesheet" th:href="@{/static/css/estilos.css}">
+    
+</head>
+<body>
+    <h1 th:text="${titulo}">ALTA</h1>
+
+    <table>
+        <form action="">
+            <div>
+                <label for="">Cédula:</label>
+                <input type="number">
+            </div>
+        </form>
+        <br>
+        <form action="">
+            <div>
+                <label for="">Nombre:</label>
+                <input type="text">
+            </div>
+        </form>
+        <br>
+        <form action="">
+            <div>
+                <label for="">Fehca de Nacimiento:</label>
+                <input type="date">
+            </div>
+        </form>
+        <br>
+        <form action="">
+            <div>
+                <label for="listaDeptos">Departamento:</label>
+                <select name="listaDeptos" id="listaDeptos">
+                    <option value="Artigas">Artigas</option>
+                    <option value="Montevideo">Montevideo</option>
+                    <option value="Salto">Salto</option>
+                    <option value="Paysandu">Paysandu</option>
+                    <option value="Rocha">Rocha</option>
+                    <option value="Durazno">Durazno</option>
+                    <option value="Flores">Flores</option>
+                    <option value="Florida">Florida</option>
+                    <option value="Maldonado">Maldonado</option>
+                    <option value="Lavalleja">Lavalleja</option>
+                    <option value="Rivera">Rivera</option>
+                    <option value="Tacuarembo">Tacuarembo</option>
+                    <option value="Mercedes">Mercedes</option>
+                    <option value="RioNegro">Rio Negro</option>
+                    <option value="Colonia">Colonia</option>
+                    <option value="Canelones">Canelones</option>
+                    <option value="CerroLargo">Cerro Largo</option>
+                    <option value="CerroLargo">Cerro Largo</option>
+                </select>
+            </div>
+        </form>
+        <br>
+        <form action="">
+            <div>
+                <label for="">Foto:</label>
+                <input type="text">
+            </div>
+        </form>
+        <br>
+        <form action="">
+            <div>
+                <label for="">Curriculum:</label>
+                <input type="text">
+                
+            </div>
+        </form>
+    </table>
+
+
+    <footer >
+        <div>
+            Reservado los derechos a Bios Work® - 2025
+        </div>
+    </footer>
+
+</body>
+</html>
